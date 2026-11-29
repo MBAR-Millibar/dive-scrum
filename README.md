@@ -57,6 +57,25 @@ Dive-Scrum is open. Questions, ideas and corrections are welcome as issues and p
 
 Dive-Scrum is adapted from The Scrum Guide by Ken Schwaber and Jeff Sutherland, and is shared under the same licence: [Creative Commons Attribution-ShareAlike 4.0](LICENSE). See [ATTRIBUTION.md](ATTRIBUTION.md).
 
+## Author
+
+Dive-Scrum is written by **Leandro Frigerio** of Millibar Technologies, Berlin. It brings together two worlds he works in: Scrum and Agile, and professional diving.
+
+- **Diving:** PADI Master Instructor · IANTD and NACD Full Cave Diver
+- **Scrum and Agile:** Scrum.org certified in Professional Scrum Master I, Professional Scrum Product Owner I, Professional Scrum with Kanban I, Professional Agile Leadership I and Professional Agile Leadership – Evidence-Based Management
+
+<p>
+  <img src="assets/badges/scrum-org-psm-i.svg" alt="Professional Scrum Master I (PSM I)" title="Professional Scrum Master I (PSM I)" width="56" height="56">
+  <img src="assets/badges/scrum-org-pspo-i.svg" alt="Professional Scrum Product Owner I (PSPO I)" title="Professional Scrum Product Owner I (PSPO I)" width="56" height="56">
+  <img src="assets/badges/scrum-org-psk-i.svg" alt="Professional Scrum with Kanban I (PSK I)" title="Professional Scrum with Kanban I (PSK I)" width="56" height="56">
+  <img src="assets/badges/scrum-org-pal-i.svg" alt="Professional Agile Leadership I (PAL I)" title="Professional Agile Leadership I (PAL I)" width="56" height="56">
+  <img src="assets/badges/scrum-org-pal-ebm.svg" alt="Professional Agile Leadership – Evidence-Based Management (PAL-EBM)" title="Professional Agile Leadership – Evidence-Based Management (PAL-EBM)" width="56" height="56">
+</p>
+
+[Scrum.org profile](https://www.scrum.org/user/980230) · [LinkedIn](https://www.linkedin.com/in/leandro-frigerio/) · [leandro.berlin](https://leandro.berlin)
+
+Certification names and badges belong to Scrum.org. Scrum.org has not reviewed or endorsed Dive-Scrum.
+
 ## Initiated by Millibar
 
 Dive-Scrum was initiated by [Millibar Technologies](https://millibar.io/), Berlin. Millibar is built on these principles and supports the practice, but a center can use Dive-Scrum without it.

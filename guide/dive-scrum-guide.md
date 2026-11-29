@@ -239,4 +239,4 @@ This guide will change as dive centers use it. Feedback is welcome as issues and
 
 Dive-Scrum is adapted from [The Scrum Guide](https://scrumguides.org/) (November 2020) by Ken Schwaber and Jeff Sutherland, shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Ken Schwaber and Jeff Sutherland have not reviewed or endorsed Dive-Scrum.
 
-Dive-Scrum was initiated by Millibar Technologies, Berlin.
+Dive-Scrum was written by Leandro Frigerio and initiated by Millibar Technologies, Berlin.
