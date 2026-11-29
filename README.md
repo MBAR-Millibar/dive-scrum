@@ -79,8 +79,6 @@ Dive-Scrum is written by **Leandro Frigerio** of Millibar Technologies, Berlin. 
 
 <br clear="left">
 
-Certification names and badges belong to Scrum.org. Scrum.org has not reviewed or endorsed Dive-Scrum.
-
 ## Initiated by Millibar
 
 Dive-Scrum was initiated by [Millibar Technologies](https://millibar.io/), Berlin. Millibar is built on these principles and supports the practice, but a center can use Dive-Scrum without it.
