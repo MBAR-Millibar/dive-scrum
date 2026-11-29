@@ -63,6 +63,8 @@ Dive-Scrum is adapted from The Scrum Guide by Ken Schwaber and Jeff Sutherland, 
 
 Dive-Scrum is written by **Leandro Frigerio** of Millibar Technologies, Berlin. It brings together two worlds he works in: Scrum and Agile, and professional diving.
 
+**Tech:** 25+ years in Tech and Development
+
 **Diving:** PADI Master Instructor · Emergency First Response Instructor · IANTD and NACD Full Cave Diver
 
 **Scrum and Agile:** Scrum.org certified PSM I · PSPO I · PSK I · PAL I · PAL-EBM
