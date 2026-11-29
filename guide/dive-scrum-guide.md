@@ -27,7 +27,7 @@ Dive-Scrum is built on Scrum. Where an idea is unchanged, it keeps Scrum's name.
 
 ## 2. The Standards come first
 
-All work in Dive-Scrum happens within the **Standards**: the rules of the training agency the center works with, together with local law.
+All work in Dive-Scrum happens within the **Standards**: the rules of the training agency the center works with, together with local law. Local law ranks above any agency standard.
 
 - The Standards rank above the center and above every Dive-Scrum role and event.
 - Everyone in the center is accountable for adhering to them, not one role.
@@ -99,8 +99,8 @@ Divemaster candidates join the Dive Team step by step as their training progress
 
 ### Outside the team
 
-- **Standard Authority.** The training agency, reached through its training consultant. It sets the Standards that frame all work. It is not part of the team.
-- **Guests.** The divers and students. They are the team's most important stakeholders and give feedback at the Dive Sprint Review.
+- **Standard Authority.** The training agency, reached through its training consultant. It sets the Standards that frame all work, always within local law, which ranks above any agency. It is not part of the team.
+- **Guests.** The divers and students. They are the team's most important stakeholders. Their feedback, gathered during the week, is used at the Dive Sprint Review.
 
 ### Who calls a dive
 
@@ -242,4 +242,4 @@ This guide will change as dive centers use it. Feedback is welcome as issues and
 
 Dive-Scrum is adapted from [The Scrum Guide](https://scrumguides.org/) (November 2020) by Ken Schwaber and Jeff Sutherland, shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Ken Schwaber and Jeff Sutherland have not reviewed or endorsed Dive-Scrum.
 
-Dive-Scrum was written by Leandro Frigerio and initiated by Millibar Technologies, Berlin.
+Dive-Scrum was written by Leandro Frigerio, with 25+ years in Tech and Development, and initiated by Millibar Technologies, Berlin.

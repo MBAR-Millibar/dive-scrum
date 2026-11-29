@@ -5,12 +5,12 @@ How Dive-Scrum terms relate to Scrum. **Same** means the Scrum term is kept unch
 | Dive-Scrum term | Scrum term | Kind | Meaning in Dive-Scrum |
 | --- | --- | --- | --- |
 | Standards | – | New | The training agency's rules plus local law. They frame all work and rank above the center. |
-| Standard Authority | – | New | The training agency, reached through its training consultant. Outside the team. |
+| Standard Authority | – | New | The training agency, reached through its training consultant. Sets the Standards within local law, which ranks above it. Outside the team. |
 | Diving Experience | Product | Adapted | The value the center delivers to guests. |
 | Diving Experience Owner | Product Owner | Adapted | Accountable for the Diving Experience, the Experience Goal and the Experience Backlog. |
 | Team Coach | Scrum Master | New name | Serves the team: rhythm, events, impediments, keeping the Standards visible. |
 | Dive Team | Developers | Adapted | The staff on that week's schedule. |
-| Guests | Stakeholders | Adapted | Divers and students; give feedback at the Dive Sprint Review. |
+| Guests | Stakeholders | Adapted | Divers and students; their feedback is used at the Dive Sprint Review. |
 | Dive Sprint | Sprint | Adapted | One week of operation. |
 | Dive Sprint Planning | Sprint Planning | Adapted | Start of the week: why, what, how. |
 | Daily Scrum | Daily Scrum | Same | The morning staff briefing. |
