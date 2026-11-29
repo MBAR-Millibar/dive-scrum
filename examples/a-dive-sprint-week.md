@@ -4,7 +4,7 @@
 
 ## The center
 
-A small center on a lake, running courses and guided dives. This week's Dive Team: two instructors, one divemaster, one Divemaster candidate and one person at the front desk. The center manager is the Diving Experience Owner. One of the instructors is the Team Coach.
+A small center on a lake, running courses and guided dives. It runs one-week Dive Sprints. This week's Dive Team: two instructors, one divemaster, one Divemaster candidate and one person at the front desk. The center manager is the Diving Experience Owner. One of the instructors is the Team Coach.
 
 **Experience Goal:** every guest finishes their stay more confident than they started.
 

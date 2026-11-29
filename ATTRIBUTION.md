@@ -11,7 +11,7 @@ The Dive-Scrum Guide follows the structure and many ideas of The Scrum Guide, re
 
 - Added the **Standards** of the training agency as a frame above the whole framework, and the **Standard Authority** outside the team.
 - Renamed and re-scoped the accountabilities: **Diving Experience Owner** (Product Owner), **Team Coach** (Scrum Master), **Dive Team** (Developers).
-- Fixed the Sprint at one week of operation (**Dive Sprint**) and adapted the events to a dive center.
+- Set the Sprint to a fixed length of one week, two weeks at most (**Dive Sprint**), and adapted the events to a dive center.
 - Renamed the artifacts and commitments: **Experience Backlog** and **Experience Goal**, **Dive Sprint Plan** and **Dive Sprint Goal**, **Dive activity** and **Definition of Done**.
 - Added the **Definition of Safe**, the **Definition of Ready**, the leader-in-the-water rule and the stop rule.
 - Removed velocity and added rules on measuring progress.

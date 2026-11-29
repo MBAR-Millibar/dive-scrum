@@ -15,9 +15,9 @@
 Dive-Scrum applies Agile thinking and adapts [Scrum](https://scrumguides.org/) to the way dive centers work:
 
 - **The Standards come first.** The training agency's standards frame everything, and everyone is accountable for them.
-- **A Dive Sprint is one week of operation.** Each dive, day trip or course day is a step inside it.
+- **A Dive Sprint has a fixed length: one week recommended, two weeks at most.** Each dive, day trip or course day is a step inside it.
 - **The product is the Diving Experience.** The goal is a successful diving experience within the standards.
-- **Plan the dive, dive the plan.** Inside a dive the plan is fixed; the team adapts on the surface, between dives and at the end of the week.
+- **Plan the dive, dive the plan.** Inside a dive the plan is fixed; the team adapts on the surface, between dives and at the end of each Dive Sprint.
 - **Any diver can end any dive**, at any time, for any reason, with no blame.
 
 ## At a glance
@@ -26,7 +26,7 @@ Dive-Scrum applies Agile thinking and adapts [Scrum](https://scrumguides.org/) t
 | --- | --- |
 | **Accountabilities** | Diving Experience Owner · Team Coach · Dive Team |
 | **Outside the team** | Standard Authority (the training agency) · Guests |
-| **Events** | Dive Sprint (1 week) · Dive Sprint Planning · Daily Scrum · Dive Sprint Review · Dive Sprint Retrospective |
+| **Events** | Dive Sprint (1 week, 2 at most) · Dive Sprint Planning · Daily Scrum · Dive Sprint Review · Dive Sprint Retrospective |
 | **Artifacts → commitments** | Experience Backlog → Experience Goal · Dive Sprint Plan → Dive Sprint Goal · Dive activity → Definition of Done |
 | **Added for diving** | Definition of Safe · Definition of Ready |
 

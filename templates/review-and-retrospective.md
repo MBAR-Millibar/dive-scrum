@@ -1,4 +1,4 @@
-# End of the week
+# End of the Dive Sprint
 
 ## Dive Sprint Review (up to 1 hour)
 
@@ -15,13 +15,13 @@
 
 ## Dive Sprint Retrospective (up to 45 minutes)
 
-| Went well | Went wrong | Change next week |
+| Went well | Went wrong | Change next Dive Sprint |
 | --- | --- | --- |
 | | | |
 
 **The one improvement we carry into the next Dive Sprint:**
 
-**Improvements from last week, carried out?**
+**Improvements from the last Dive Sprint, carried out?**
 
 ## Progress we track
 

@@ -10,7 +10,7 @@
 
 ## Backlog
 
-Ordered from top (next) to bottom (later). Keep the top items small enough to fit in one week.
+Ordered from top (next) to bottom (later). Keep the top items small enough to fit in one Dive Sprint.
 
 | # | Item | Type | Value for guests | Ready? | Notes |
 | --- | --- | --- | --- | --- | --- |

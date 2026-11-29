@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Dive Sprint: a fixed length, one week recommended and two weeks at most (was fixed at one week). Events, glossary and templates now refer to the Dive Sprint instead of the week.
+- Measuring progress: the Diving Experience is the goal progress is measured against.
+- Standards: local law ranks above any agency standard.
+
 ## 0.1 · November 2026 · Draft proposal
 
 First public draft.

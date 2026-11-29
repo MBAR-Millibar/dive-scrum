@@ -1,13 +1,13 @@
 # Dive Sprint Plan
 
-**Week:** from ____ to ____
+**Dive Sprint:** from ____ to ____ (one week recommended, two weeks at most)
 **Diving Experience Owner:**
 **Team Coach:**
-**Dive Team this week:**
+**Dive Team for this Dive Sprint:**
 
 ## Dive Sprint Goal
 
-> The single objective of this week.
+> The single objective of this Dive Sprint.
 
 ## Chosen items
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | | | |
 
-## The week
+## The days
 
 | Day | Dive activities | Sites | Leader in the water | Notes |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@
 - Separation procedure:
 - Alternative site if conditions change:
 
-## Definition of Done for this week
+## Definition of Done for this Dive Sprint
 
 - [ ] Within the Standards
 - [ ] Safe: everyone back within limits

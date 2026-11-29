@@ -42,7 +42,7 @@ A dive center works in a complex environment. Conditions, visibility, current, t
 Three pillars hold it up:
 
 - **Transparency.** The goal, the plan, the limits and the state of the team and guests are visible to everyone who works on them.
-- **Inspection.** The team inspects progress and conditions often: every morning, before every dive, and at the end of every week.
+- **Inspection.** The team inspects progress and conditions often: every morning, before every dive, and at the end of every Dive Sprint.
 - **Adaptation.** When inspection shows something is off, the team adjusts as soon as it safely can.
 
 Divers already live by *plan the dive, dive the plan*. Dive-Scrum keeps that rule. **Inside a dive, the plan is fixed**: the team executes only the contingencies agreed beforehand. **Adaptation happens at the boundaries**: on the surface, between dives, at the Daily Scrum and at the end of the week.
@@ -52,14 +52,14 @@ Divers already live by *plan the dive, dive the plan*. Dive-Scrum keeps that rul
 Dive-Scrum keeps Scrum's five values. In a dive center they mean:
 
 - **Commitment** to the guests' experience and to each other's safety.
-- **Focus** on this week's Dive Sprint Goal.
+- **Focus** on the current Dive Sprint Goal.
 - **Openness** about conditions, mistakes, near misses and how people feel.
 - **Respect** for each person's skills, limits and judgment, staff and guests alike.
 - **Courage** to say "not today". Calling a dive early is a courageous act, never a failure.
 
 ## 5. The Dive-Scrum Team
 
-The Dive-Scrum Team is the dive center team: one Diving Experience Owner, one Team Coach and the Dive Team. It is small enough to stay nimble and has all the skills needed to deliver the week's dive activities.
+The Dive-Scrum Team is the dive center team: one Diving Experience Owner, one Team Coach and the Dive Team. It is small enough to stay nimble and has all the skills needed to deliver the Dive Sprint's dive activities.
 
 ### Diving Experience Owner
 
@@ -78,7 +78,7 @@ Usually this is the center manager or owner. It is one person, not a committee.
 
 The Team Coach serves the team and the center. The Team Coach:
 
-- keeps the weekly rhythm and makes sure the events happen and stay within their timebox;
+- keeps the Dive Sprint rhythm and makes sure the events happen and stay within their timebox;
 - helps everyone understand Dive-Scrum and the Standards, and keeps both visible in planning;
 - is the team's contact with the agency's training consultant;
 - removes impediments that slow the team down;
@@ -88,9 +88,9 @@ The Team Coach does not write the Standards and does not command in the water.
 
 ### Dive Team
 
-The Dive Team is the staff on that week's schedule: instructors, divemasters, dive guides, boat crew and front desk as needed. The Dive Team:
+The Dive Team is the staff on the schedule for the Dive Sprint: instructors, divemasters, dive guides, boat crew and front desk as needed. The Dive Team:
 
-- decides how to deliver the week's dive activities;
+- decides how to deliver the Dive Sprint's dive activities;
 - creates the Dive Sprint Plan and adapts it each day;
 - holds each other accountable as professionals;
 - instils quality by meeting the Definition of Done.
@@ -100,7 +100,7 @@ Divemaster candidates join the Dive Team step by step as their training progress
 ### Outside the team
 
 - **Standard Authority.** The training agency, reached through its training consultant. It sets the Standards that frame all work, always within local law, which ranks above any agency. It is not part of the team.
-- **Guests.** The divers and students. They are the team's most important stakeholders. Their feedback, gathered during the week, is used at the Dive Sprint Review.
+- **Guests.** The divers and students. They are the team's most important stakeholders. Their feedback, gathered during the Dive Sprint, is used at the Dive Sprint Review.
 
 ### Who calls a dive
 
@@ -109,13 +109,15 @@ Divemaster candidates join the Dive Team step by step as their training progress
 
 ## 6. Dive-Scrum events
 
-Each event is a formal chance to inspect and adapt. Holding them at the same time and place every week reduces complexity.
+Each event is a formal chance to inspect and adapt. Holding them at the same time and place in every Dive Sprint reduces complexity.
 
-Timeboxes below are maximums for a one-week Dive Sprint. They are proposals for v0.1 and will be tested.
+Timeboxes below are maximums for a one-week Dive Sprint. For a two-week Dive Sprint, Planning, Review and Retrospective may take up to twice as long. They are proposals for v0.1 and will be tested.
 
 ### The Dive Sprint
 
-The Dive Sprint is **one week of operation**. It is the container for all the other events. A new Dive Sprint starts as soon as the previous one ends.
+The Dive Sprint is a **fixed length of time**: **one week is recommended, two weeks is the maximum**. The team chooses the length and keeps it, because a steady rhythm matters more than the exact number of days. Shorter Dive Sprints give more chances to inspect and adapt; conditions, guests and staff change too quickly for longer ones.
+
+The Dive Sprint is the container for all the other events. A new Dive Sprint starts as soon as the previous one ends.
 
 Each dive, day trip or course day is a step inside the Dive Sprint. Guest stays do not need to line up with Dive Sprints.
 
@@ -130,12 +132,12 @@ The Diving Experience Owner may cancel a Dive Sprint if its goal becomes obsolet
 
 ### Dive Sprint Planning
 
-*Start of the week · up to 2 hours*
+*Start of the Dive Sprint · up to 2 hours*
 
-The whole team plans the week together. Dive Sprint Planning answers three questions:
+The whole team plans the Dive Sprint together. Dive Sprint Planning answers three questions:
 
-1. **Why is this week valuable?** The Diving Experience Owner proposes how the week can serve the Experience Goal. The team agrees the **Dive Sprint Goal**.
-2. **What can be done this week?** The team picks items from the Experience Backlog: courses, trips, guided dives, improvements.
+1. **Why is this Dive Sprint valuable?** The Diving Experience Owner proposes how the Dive Sprint can serve the Experience Goal. The team agrees the **Dive Sprint Goal**.
+2. **What can be done in this Dive Sprint?** The team picks items from the Experience Backlog: courses, trips, guided dives, improvements.
 3. **How will it be done?** The team plans schedule, staff, sites, limits and contingencies.
 
 The Dive Sprint Goal, the chosen items and the plan together make the **Dive Sprint Plan**.
@@ -155,15 +157,15 @@ The Daily Scrum does not replace the dive briefing that the Standards require be
 
 ### Dive Sprint Review
 
-*End of the week · up to 1 hour*
+*End of the Dive Sprint · up to 1 hour*
 
-The team and the Diving Experience Owner inspect what was delivered against the Dive Sprint Goal: the dive activities, guest feedback and dive logs. They decide what to adapt, and the Experience Backlog is updated. Guest feedback gathered during the week is the most important input.
+The team and the Diving Experience Owner inspect what was delivered against the Dive Sprint Goal: the dive activities, guest feedback and dive logs. They decide what to adapt, and the Experience Backlog is updated. Guest feedback gathered during the Dive Sprint is the most important input.
 
 ### Dive Sprint Retrospective
 
-*End of the week · up to 45 minutes*
+*End of the Dive Sprint · up to 45 minutes*
 
-The team inspects how the week went for people, interactions, processes, tools, gear and the Definition of Done. It asks what went well, what went wrong and what to change. The most useful improvement goes into the next Dive Sprint Plan.
+The team inspects how the Dive Sprint went for people, interactions, processes, tools, gear and the Definition of Done. It asks what went well, what went wrong and what to change. The most useful improvement goes into the next Dive Sprint Plan.
 
 ## 7. Dive-Scrum artifacts
 
@@ -171,17 +173,17 @@ Artifacts make work and value transparent. Each one carries a **commitment** tha
 
 ### Experience Backlog → Experience Goal
 
-The Experience Backlog is the ordered list of what the center could deliver or improve: courses, trips, services, improvements to the operation. The Diving Experience Owner orders it. Refinement breaks large items into smaller ones that fit in a week.
+The Experience Backlog is the ordered list of what the center could deliver or improve: courses, trips, services, improvements to the operation. The Diving Experience Owner orders it. Refinement breaks large items into smaller ones that fit in one Dive Sprint.
 
-A long course, such as Divemaster training, is one item that spans several Dive Sprints. Each week, the modules finished that week count as progress.
+A long course, such as Divemaster training, is one item that spans several Dive Sprints. In each Dive Sprint, the modules finished count as progress.
 
 **Commitment: the Experience Goal.** It describes a future state of the Diving Experience that the team works towards, for example *"every guest finishes their stay more confident than they started"*. The team pursues one Experience Goal at a time.
 
 ### Dive Sprint Plan → Dive Sprint Goal
 
-The Dive Sprint Plan is the week's Dive Sprint Goal, the chosen backlog items and the plan for delivering them. It belongs to the Dive Team and is updated every day.
+The Dive Sprint Plan is the Dive Sprint Goal, the chosen backlog items and the plan for delivering them. It belongs to the Dive Team and is updated every day.
 
-**Commitment: the Dive Sprint Goal.** The single objective of the week. It stays fixed for the week; the plan around it can change.
+**Commitment: the Dive Sprint Goal.** The single objective of the Dive Sprint. It stays fixed for the Dive Sprint; the plan around it can change.
 
 ### Dive activity → Definition of Done
 
