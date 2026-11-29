@@ -15,6 +15,12 @@ Dive-Scrum is a lightweight framework that helps a dive center team deliver safe
 
 This guide defines Dive-Scrum: its accountabilities, events, artifacts and the rules that bind them. It is deliberately short. It does not describe how to dive, how to teach, or how to run a business. Those are covered by your training agency, your center's policies and your own experience. Dive-Scrum gives them a shared rhythm.
 
+### What is Scrum?
+
+Scrum is a lightweight framework that helps teams solve complex problems in short cycles. Ken Schwaber and Jeff Sutherland created it in the early 1990s. A small, self-managing team works in fixed-length Sprints of one month or less. It plans each Sprint together, checks progress every day, and at the end reviews the result and how it worked, then adapts. Scrum started in software and is now used in many fields. Its rules are defined in [The Scrum Guide](https://scrumguides.org/scrum-guide.html). You do not need to know Scrum to use Dive-Scrum, but reading the Scrum Guide helps.
+
+### Built on Scrum
+
 Dive-Scrum is built on Scrum. Where an idea is unchanged, it keeps Scrum's name. Where diving changes the meaning, the name says "Dive" or "Diving". Only what Scrum does not have gets a new name.
 
 ## 2. The Standards come first

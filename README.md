@@ -4,6 +4,10 @@
 
 > **Status: v0.1, draft proposal.** Published for discussion. Everything can change before v1.0.
 
+## What is Scrum?
+
+Scrum is a lightweight framework that helps teams solve complex problems in short cycles. Ken Schwaber and Jeff Sutherland created it in the early 1990s. A small, self-managing team works in fixed-length Sprints of one month or less. It plans each Sprint together, checks progress every day, and at the end reviews the result and how it worked, then adapts. Scrum started in software and is now used in many fields. The rules are defined in [The Scrum Guide](https://scrumguides.org/scrum-guide.html).
+
 ## What it is
 
 Dive-Scrum adapts [Scrum](https://scrumguides.org/) to the way dive centers work:
