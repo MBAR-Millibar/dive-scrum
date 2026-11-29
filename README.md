@@ -1,0 +1,56 @@
+# Dive-Scrum
+
+**Scrum for dive centers.** A lightweight framework that helps a dive center team deliver safe, enjoyable diving experiences in an environment that changes every day.
+
+> **Status: v0.1, draft proposal.** Published for discussion. Everything can change before v1.0.
+
+## What it is
+
+Dive-Scrum adapts [Scrum](https://scrumguides.org/) to the way dive centers work:
+
+- **The Standards come first.** The training agency's standards frame everything, and everyone is accountable for them.
+- **A Dive Sprint is one week of operation.** Each dive, day trip or course day is a step inside it.
+- **The product is the Diving Experience.** The goal is a successful diving experience within the standards.
+- **Plan the dive, dive the plan.** Inside a dive the plan is fixed; the team adapts on the surface, between dives and at the end of the week.
+- **Any diver can end any dive**, at any time, for any reason, with no blame.
+
+## At a glance
+
+| | Dive-Scrum |
+| --- | --- |
+| **Accountabilities** | Diving Experience Owner · Team Coach · Dive Team |
+| **Outside the team** | Standard Authority (the training agency) · Guests |
+| **Events** | Dive Sprint (1 week) · Dive Sprint Planning · Daily Scrum · Dive Sprint Review · Dive Sprint Retrospective |
+| **Artifacts → commitments** | Experience Backlog → Experience Goal · Dive Sprint Plan → Dive Sprint Goal · Dive activity → Definition of Done |
+| **Added for diving** | Definition of Safe · Definition of Ready |
+
+## Read
+
+- [The Dive-Scrum Guide](guide/dive-scrum-guide.md): the rules of the game
+- [Glossary](guide/glossary.md): every term, and how it maps to Scrum
+- [Example: one Dive Sprint at a lakeside dive center](examples/a-dive-sprint-week.md)
+
+## Use
+
+Templates you can print or copy:
+
+- [Experience Backlog](templates/experience-backlog.md)
+- [Dive Sprint Plan](templates/dive-sprint-plan.md), with Definition of Safe and Definition of Done
+- [Daily Scrum card](templates/daily-scrum.md)
+- [Review and Retrospective](templates/review-and-retrospective.md)
+
+## Scope
+
+Recreational diving, as each training agency defines it. Dive-Scrum does not replace any agency standard, procedure or training.
+
+## Contribute
+
+Dive-Scrum is open. Questions, ideas and corrections are welcome as issues and pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+Dive-Scrum is adapted from The Scrum Guide by Ken Schwaber and Jeff Sutherland, and is shared under the same licence: [Creative Commons Attribution-ShareAlike 4.0](LICENSE). See [ATTRIBUTION.md](ATTRIBUTION.md).
+
+## Initiated by Millibar
+
+Dive-Scrum was initiated by [Millibar Technologies](https://millibar.io/), Berlin. Millibar is built on these principles and supports the practice, but a center can use Dive-Scrum without it.
