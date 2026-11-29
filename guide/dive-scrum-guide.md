@@ -217,8 +217,11 @@ Dive-Scrum v0.1 applies to **recreational diving**, as each training agency defi
 
 ## 9. Measuring progress
 
+Progress in Dive-Scrum is measured against one goal: a successful **Diving Experience** within the Standards. Every measure should show whether guests leave safer, more confident and keen to dive again, and whether the team is moving towards its Experience Goal.
+
 Dive-Scrum does not use velocity. A center tracks:
 
+- progress towards the Experience Goal;
 - whether the Dive Sprint Goal was met;
 - guest feedback;
 - improvements from the Dive Sprint Retrospective that were carried out.
