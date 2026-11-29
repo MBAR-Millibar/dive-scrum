@@ -59,9 +59,11 @@ Dive-Scrum is adapted from The Scrum Guide by Ken Schwaber and Jeff Sutherland, 
 
 ## Author
 
+<img src="assets/leandro-frigerio.jpg" alt="Leandro Frigerio" width="120" height="120" align="left">
+
 Dive-Scrum is written by **Leandro Frigerio** of Millibar Technologies, Berlin. It brings together two worlds he works in: Scrum and Agile, and professional diving.
 
-- **Diving:** PADI Master Instructor · IANTD and NACD Full Cave Diver
+- **Diving:** PADI Master Instructor · Emergency First Response Instructor · IANTD and NACD Full Cave Diver
 - **Scrum and Agile:** Scrum.org certified in Professional Scrum Master I, Professional Scrum Product Owner I, Professional Scrum with Kanban I, Professional Agile Leadership I and Professional Agile Leadership – Evidence-Based Management
 
 <p>
@@ -73,6 +75,8 @@ Dive-Scrum is written by **Leandro Frigerio** of Millibar Technologies, Berlin. 
 </p>
 
 [Scrum.org profile](https://www.scrum.org/user/980230) · [LinkedIn](https://www.linkedin.com/in/leandro-frigerio/) · [leandro.berlin](https://leandro.berlin)
+
+<br clear="left">
 
 Certification names and badges belong to Scrum.org. Scrum.org has not reviewed or endorsed Dive-Scrum.
 
