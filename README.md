@@ -1,4 +1,9 @@
-# Dive-Scrum
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dive-scrum-logo-white.png">
+    <img src="assets/dive-scrum-logo.png" alt="Dive-Scrum: Scrum for dive centers" width="420">
+  </picture>
+</h1>
 
 **Agile Scrum for dive centers.** A lightweight Agile framework that helps a dive center team deliver safe, enjoyable diving experiences in an environment that changes every day.
 
