@@ -1,16 +1,18 @@
 # Dive-Scrum
 
-**Scrum for dive centers.** A lightweight framework that helps a dive center team deliver safe, enjoyable diving experiences in an environment that changes every day.
+**Agile Scrum for dive centers.** A lightweight Agile framework that helps a dive center team deliver safe, enjoyable diving experiences in an environment that changes every day.
 
 > **Status: v0.1, draft proposal.** Published for discussion. Everything can change before v1.0.
 
-## What is Scrum?
+## Agile and Scrum
 
-Scrum is a lightweight framework that helps teams solve complex problems in short cycles. Ken Schwaber and Jeff Sutherland created it in the early 1990s. A small, self-managing team works in fixed-length Sprints of one month or less. It plans each Sprint together, checks progress every day, and at the end reviews the result and how it worked, then adapts. Scrum started in software and is now used in many fields. The rules are defined in [The Scrum Guide](https://scrumguides.org/scrum-guide.html).
+**Agile** is a way of working, often called the Agile methodology, that delivers value in small steps, learns from feedback and adapts to change instead of following a fixed long-range plan. Its values and principles were written down in 2001 in the [Manifesto for Agile Software Development](https://agilemanifesto.org/).
+
+**Scrum** is the most widely used Agile framework: a lightweight framework that helps teams solve complex problems in short cycles. Ken Schwaber and Jeff Sutherland created it in the early 1990s. A small, self-managing team works in fixed-length Sprints of one month or less. It plans each Sprint together, checks progress every day, and at the end reviews the result and how it worked, then adapts. Scrum started in software and is now used in many fields. The rules are defined in [The Scrum Guide](https://scrumguides.org/scrum-guide.html).
 
 ## What it is
 
-Dive-Scrum adapts [Scrum](https://scrumguides.org/) to the way dive centers work:
+Dive-Scrum applies Agile thinking and adapts [Scrum](https://scrumguides.org/) to the way dive centers work:
 
 - **The Standards come first.** The training agency's standards frame everything, and everyone is accountable for them.
 - **A Dive Sprint is one week of operation.** Each dive, day trip or course day is a step inside it.

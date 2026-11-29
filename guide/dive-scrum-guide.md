@@ -11,13 +11,15 @@ Version 0.1 · Draft proposal · November 2026
 
 ## 1. Purpose of this guide
 
-Dive-Scrum is a lightweight framework that helps a dive center team deliver safe, enjoyable diving experiences in an environment that changes every day.
+Dive-Scrum is a lightweight Agile framework that helps a dive center team deliver safe, enjoyable diving experiences in an environment that changes every day.
 
 This guide defines Dive-Scrum: its accountabilities, events, artifacts and the rules that bind them. It is deliberately short. It does not describe how to dive, how to teach, or how to run a business. Those are covered by your training agency, your center's policies and your own experience. Dive-Scrum gives them a shared rhythm.
 
-### What is Scrum?
+### Agile and Scrum
 
-Scrum is a lightweight framework that helps teams solve complex problems in short cycles. Ken Schwaber and Jeff Sutherland created it in the early 1990s. A small, self-managing team works in fixed-length Sprints of one month or less. It plans each Sprint together, checks progress every day, and at the end reviews the result and how it worked, then adapts. Scrum started in software and is now used in many fields. Its rules are defined in [The Scrum Guide](https://scrumguides.org/scrum-guide.html). You do not need to know Scrum to use Dive-Scrum, but reading the Scrum Guide helps.
+**Agile** is a way of working, often called the Agile methodology, that delivers value in small steps, learns from feedback and adapts to change instead of following a fixed long-range plan. Its values and principles were written down in 2001 in the [Manifesto for Agile Software Development](https://agilemanifesto.org/).
+
+**Scrum** is the most widely used Agile framework: a lightweight framework that helps teams solve complex problems in short cycles. Ken Schwaber and Jeff Sutherland created it in the early 1990s. A small, self-managing team works in fixed-length Sprints of one month or less. It plans each Sprint together, checks progress every day, and at the end reviews the result and how it worked, then adapts. Scrum started in software and is now used in many fields. Its rules are defined in [The Scrum Guide](https://scrumguides.org/scrum-guide.html). You do not need to know Agile or Scrum to use Dive-Scrum, but reading the Manifesto and the Scrum Guide helps.
 
 ### Built on Scrum
 
