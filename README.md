@@ -1,9 +1,4 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MBAR-Millibar/dive-scrum/raw/main/assets/dive-scrum-logo-white.png">
-    <img src="https://github.com/MBAR-Millibar/dive-scrum/raw/main/assets/dive-scrum-logo.png" alt="Dive-Scrum: Scrum for dive centers" width="420">
-  </picture>
-</p>
+<img src="assets/dive-scrum-banner.png" alt="Dive-Scrum: Scrum for dive centers" width="480">
 
 **Agile Scrum for dive centers.** A lightweight Agile framework that helps a dive center team deliver safe, enjoyable diving experiences in an environment that changes every day.
 
